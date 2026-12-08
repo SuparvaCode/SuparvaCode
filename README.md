@@ -22,6 +22,7 @@
 
 ### 🚀 What I'm Working On
 
+- **[Slate](https://github.com/SuparvaCode/slate)**: A handwriting-first AI study whiteboard that checks its math with a calculator and writes the working back on the board.
 - 🧠 **[Leo](https://github.com/SuparvaCode/leo)** — Open-weight calibrated decision model (`Suparva/leo-1.7b` on Hugging Face). High-speed inference for structured decision tasks in a single forward pass.
 - ⚡ **[NaturalCodz](https://github.com/SuparvaCode/naturalcodz)** — Natural logic & reasoning utilities powered by Jev AI: confidence-aware classification, routing, and guardrails.
 - 🛡️ **[DetoxMania](https://github.com/SuparvaCode/DetoxMania)** — Android digital wellness & focus enforcement engine with granular restriction capabilities.
