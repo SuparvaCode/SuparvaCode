@@ -20,15 +20,20 @@
 
 ---
 
-### 🚀 What I'm Working On
+### Featured projects
 
-- **[Slate](https://github.com/SuparvaCode/slate)**: A handwriting-first AI study whiteboard that checks its math with a calculator and writes the working back on the board.
-- 🧠 **[Leo](https://github.com/SuparvaCode/leo)** — Open-weight calibrated decision model (`Suparva/leo-1.7b` on Hugging Face). High-speed inference for structured decision tasks in a single forward pass.
-- ⚡ **[NaturalCodz](https://github.com/SuparvaCode/naturalcodz)** — Natural logic & reasoning utilities powered by Jev AI: confidence-aware classification, routing, and guardrails.
+- [Leo](https://github.com/SuparvaCode/leo): Open-weight model that turns structured questions into probabilities. [Leo-1 4B weights](https://huggingface.co/Suparva/leo-1).
+- [Slate](https://github.com/SuparvaCode/slate): Handwriting-first study whiteboard that checks math with a calculator and writes the steps on the board.
+- [NaturalCodz](https://github.com/SuparvaCode/naturalcodz): TypeScript library for classification and routing with confidence scores.
 - 🛡️ **[DetoxMania](https://github.com/SuparvaCode/DetoxMania)** — Android digital wellness & focus enforcement engine with granular restriction capabilities.
 - 🔭 **[Reticle](https://github.com/reticlehq/reticle)** — Core open-source contributor to machine-native runtime perception & automated verify loops for autonomous AI agents.
 - 🌊 **[Statewave](https://github.com/smaramwbc/statewave)** — Open-source contributor to reproducible, provenance-tagged AI agent memory runtimes.
 - ⚙️ **[2p-kt](https://github.com/tuProlog/2p-kt)** — Contributor to the Kotlin Multi-Platform ecosystem for symbolic AI and logic solvers.
+
+### Selected upstream contributions
+
+- [gopodder](https://github.com/cbrgm/gopodder/pull/87): Fixed playback timestamp parsing in Go. Shipped in [v1.4.1](https://github.com/cbrgm/gopodder/releases/tag/v1.4.1).
+- [Misskey summaly](https://github.com/misskey-dev/summaly/pull/78): Fixed link previews that errored when an oEmbed response omitted HTML.
 
 ---
 
