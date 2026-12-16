@@ -25,7 +25,6 @@
 - [Leo](https://github.com/SuparvaCode/leo): Open-weight model that turns structured questions into probabilities. [Leo-1 4B weights](https://huggingface.co/Suparva/leo-1).
 - [Slate](https://github.com/SuparvaCode/slate): Handwriting-first study whiteboard that checks math with a calculator and writes the steps on the board.
 - [NaturalCodz](https://github.com/SuparvaCode/naturalcodz): TypeScript library for classification and routing with confidence scores.
-- 🛡️ **[DetoxMania](https://github.com/SuparvaCode/DetoxMania)** — Android digital wellness & focus enforcement engine with granular restriction capabilities.
 - 🔭 **[Reticle](https://github.com/reticlehq/reticle)** — Core open-source contributor to machine-native runtime perception & automated verify loops for autonomous AI agents.
 - 🌊 **[Statewave](https://github.com/smaramwbc/statewave)** — Open-source contributor to reproducible, provenance-tagged AI agent memory runtimes.
 - ⚙️ **[2p-kt](https://github.com/tuProlog/2p-kt)** — Contributor to the Kotlin Multi-Platform ecosystem for symbolic AI and logic solvers.
