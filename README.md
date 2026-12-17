@@ -12,8 +12,8 @@
 ---
 
 <p align="center">
-  <i>Specializing in AI agent runtimes, decision intelligence, and high-performance cross-platform software.</i><br>
-  Passionate about clean architecture, invariant verification, and production-grade open source tooling.
+  I build AI tools for two kinds of questions.<br>
+  How confident is a model in its answer? Can it show its work?
 </p>
 
 </div>
@@ -22,17 +22,21 @@
 
 ### Featured projects
 
-- [Leo](https://github.com/SuparvaCode/leo): Open-weight model that turns structured questions into probabilities. [Leo-1 4B weights](https://huggingface.co/Suparva/leo-1).
-- [Slate](https://github.com/SuparvaCode/slate): Handwriting-first study whiteboard that checks math with a calculator and writes the steps on the board.
-- [NaturalCodz](https://github.com/SuparvaCode/naturalcodz): TypeScript library for classification and routing with confidence scores.
-- 🔭 **[Reticle](https://github.com/reticlehq/reticle)** — Core open-source contributor to machine-native runtime perception & automated verify loops for autonomous AI agents.
-- 🌊 **[Statewave](https://github.com/smaramwbc/statewave)** — Open-source contributor to reproducible, provenance-tagged AI agent memory runtimes.
-- ⚙️ **[2p-kt](https://github.com/tuProlog/2p-kt)** — Contributor to the Kotlin Multi-Platform ecosystem for symbolic AI and logic solvers.
+- **[Leo](https://github.com/SuparvaCode/leo)** answers several structured questions in one forward pass. [Download the 4B weights](https://huggingface.co/Suparva/leo-1) or [compare benchmark results](https://github.com/SuparvaCode/leo/blob/main/results/compare_v5.md).
+- **[Slate](https://github.com/SuparvaCode/slate)** reads handwritten math, checks it with a calculator and writes the steps on the board. [Watch the demo](https://github.com/SuparvaCode/slate/blob/main/docs/assets/slate-hero.gif).
+- **[NaturalCodz](https://github.com/SuparvaCode/naturalcodz)** gives TypeScript apps confidence scores for classification and routing.
 
-### Selected upstream contributions
+### Merged contributions
 
-- [gopodder](https://github.com/cbrgm/gopodder/pull/87): Fixed playback timestamp parsing in Go. Shipped in [v1.4.1](https://github.com/cbrgm/gopodder/releases/tag/v1.4.1).
-- [Misskey summaly](https://github.com/misskey-dev/summaly/pull/78): Fixed link previews that errored when an oEmbed response omitted HTML.
+| Project | What changed |
+| --- | --- |
+| [Arize Phoenix](https://github.com/Arize-ai/phoenix/pull/16895) | Fixed the TypeScript client so experiment evaluations keep their metadata. |
+| [Statewave](https://github.com/smaramwbc/statewave/pull/504) | Added regression tests for invalid characters and trailing newlines in request IDs. |
+| [Reticle](https://github.com/reticlehq/reticle/pull/1384) | Clarified the error message when a connected session has no project ID. |
+| [gopodder](https://github.com/cbrgm/gopodder/pull/87) | Fixed playback timestamps with time zone offsets in Go. Shipped in [v1.4.1](https://github.com/cbrgm/gopodder/releases/tag/v1.4.1). |
+| [Misskey summaly](https://github.com/misskey-dev/summaly/pull/78) | Fixed link previews when an oEmbed response omits HTML. |
+
+**Open pull request** · [Fix inverted conditions in 2p-kt's Kotlin logic solver](https://github.com/tuProlog/2p-kt/pull/1015).
 
 ---
 
