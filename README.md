@@ -36,8 +36,6 @@
 | [gopodder](https://github.com/cbrgm/gopodder/pull/87) | Fixed playback timestamps with time zone offsets in Go. Shipped in [v1.4.1](https://github.com/cbrgm/gopodder/releases/tag/v1.4.1). |
 | [Misskey summaly](https://github.com/misskey-dev/summaly/pull/78) | Fixed link previews when an oEmbed response omits HTML. |
 
-**Open pull request** · [Fix inverted conditions in 2p-kt's Kotlin logic solver](https://github.com/tuProlog/2p-kt/pull/1015).
-
 ---
 
 ### 🛠️ Skills & Technologies
